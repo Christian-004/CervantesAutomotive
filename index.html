@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cervantes Automotive</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0F0F0F;
+    color:#F8FAFC;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero .accent{
+    color:#7C3AED;
+}
+
+.hero p{
+    font-size:1.2rem;
+    color:#A1A1AA;
+    max-width:700px;
+    margin:auto;
+}
+
+.button{
+    display:inline-block;
+    margin-top:30px;
+    background:#7C3AED;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.button:hover{
+    transform:translateY(-2px);
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#171717;
+    border:1px solid #27272A;
+    padding:30px;
+    border-radius:12px;
+}
+
+.card h3{
+    color:#7C3AED;
+    margin-bottom:10px;
+}
+
+.about{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    color:#D4D4D8;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin-bottom:10px;
+}
+
+.footer{
+    border-top:1px solid #27272A;
+    padding:30px;
+    text-align:center;
+    color:#71717A;
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+    <div class="container">
+
+        <h1>
+            YOUR <span class="accent">BUSINESS</span> NAME
+        </h1>
+
+        <p>
+            Certified Jaguar Land Rover Technician providing
+            specialized cooling system repairs, brake service,
+            maintenance, and inspections.
+        </p>
+
+        <a href="tel:5555555555" class="button">
+            Call For A Quote
+        </a>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Dealer-Level Experience. Independent Pricing.
+        </h2>
+
+        <div class="about">
+
+            <p>
+                With years of Jaguar Land Rover dealership experience,
+                I specialize in the repairs and maintenance that owners
+                need most. My focus is on providing quality workmanship,
+                honest recommendations, and professional service without
+                dealership overhead.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Services
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Cooling System Repairs</h3>
+                <p>
+                    Water pumps, thermostats, coolant pipes,
+                    expansion tanks, hoses, and leak diagnosis.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Brake Service</h3>
+                <p>
+                    Pads, rotors, wear sensors, inspections,
+                    and brake fluid service.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Maintenance</h3>
+                <p>
+                    Spark plugs, belts, air filters,
+                    cabin filters, and scheduled maintenance items.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Pre-Purchase Inspections</h3>
+                <p>
+                    Professional inspections for buyers considering
+                    a used Jaguar or Land Rover.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Why Owners Choose Me
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Certified Experience</h3>
+                <p>
+                    Jaguar Land Rover certified technician.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Focused Expertise</h3>
+                <p>
+                    Specializing in the repairs these vehicles commonly need.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Honest Communication</h3>
+                <p>
+                    Clear recommendations and straightforward pricing.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="container contact">
+
+        <h2 class="section-title">
+            Contact
+        </h2>
+
+        <p><strong>Phone:</strong> (555) 555-5555</p>
+
+        <p><strong>Email:</strong> info@yourbusiness.com</p>
+
+        <p><strong>Service Area:</strong> Wilson, Raleigh, Clayton and surrounding areas</p>
+
+        <br>
+
+        <a href="tel:5555555555" class="button">
+            Call or Text
+        </a>
+
+    </div>
+
+</section>
+
+<div class="footer">
+    © 2026 Your Business Name
+</div>
+
+</body>
+</html>
